@@ -1,0 +1,21 @@
+{
+  "name": "cronagol",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Cronagol: campionati e coppe europee in diretta (sorgenti ricostruiti il 7/12/2026)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "pubblica": "vite build && node strumenti/pubblica.js"
+  },
+  "dependencies": {
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.3.4",
+    "vite": "6.0.7"
+  }
+}
